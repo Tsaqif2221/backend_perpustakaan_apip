@@ -1,0 +1,1 @@
+TUGAS PERKULIAHAN BAB 10 - Implementasi REST API + PostgreSQL + ORM (Prisma)
