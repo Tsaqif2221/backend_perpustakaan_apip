@@ -5,16 +5,16 @@ export declare class BukuController {
     private readonly bukuService;
     constructor(bukuService: BukuService);
     create(dto: CreateBukuDto): import("@prisma/client").Prisma.Prisma__BukuClient<{
-        id: string;
         judul: string;
         penulis: string;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
     }, never, import("@prisma/client/runtime/library").DefaultArgs, import("@prisma/client").Prisma.PrismaClientOptions>;
     findAll(search?: string): import("@prisma/client").Prisma.PrismaPromise<{
-        id: string;
         judul: string;
         penulis: string;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
     }[]>;
@@ -23,16 +23,16 @@ export declare class BukuController {
         totalPenulis: number;
     }>;
     findOne(id: string): Promise<{
-        id: string;
         judul: string;
         penulis: string;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
     }>;
     update(id: string, dto: UpdateBukuDto): Promise<{
-        id: string;
         judul: string;
         penulis: string;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
     }>;
